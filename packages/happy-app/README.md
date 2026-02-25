@@ -79,6 +79,22 @@ We're engineers scattered across Bay Area coffee shops and hacker houses, consta
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Development setup including iOS, Android, and macOS desktop variant builds
 - **[Edit docs at github.com/slopus/slopus.github.io](https://github.com/slopus/slopus.github.io)** - Help improve our documentation and guides
 
+## Android Release Center (self-hosted)
+
+For private Android distribution, publish APKs to the release center canonical path:
+
+`/releases/happy-app/android/stable/<version_name>/happy-app-<version_name>.apk`
+
+and keep:
+
+`/releases/happy-app/android/stable/latest.json`
+
+in sync.
+
+Helper script:
+
+`/Users/peak/Desktop/codex/happy/scripts/publish-android-release-center.sh`
+
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.

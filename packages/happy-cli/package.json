@@ -83,6 +83,7 @@
     "// ==== Setup ====": "",
     "setup:dev": "node scripts/setup-dev.cjs",
     "doctor": "node scripts/env-wrapper.cjs stable doctor",
+    "router:local": "node scripts/local-route-proxy.mjs",
     "// ==== Development Linking ====": "",
     "link:dev": "node scripts/link-dev.cjs",
     "unlink:dev": "node scripts/link-dev.cjs unlink"

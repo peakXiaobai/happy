@@ -1,10 +1,13 @@
 import { MMKV } from 'react-native-mmkv';
+import { Platform } from 'react-native';
 
 // Separate MMKV instance for server config that persists across logouts
 const serverConfigStorage = new MMKV({ id: 'server-config' });
 
 const SERVER_KEY = 'custom-server-url';
-const DEFAULT_SERVER_URL = 'https://api.cluster-fluster.com';
+const DEFAULT_CLOUD_SERVER_URL = 'https://api.cluster-fluster.com';
+const DEFAULT_ANDROID_LOCAL_SERVER_URL = process.env.EXPO_PUBLIC_HAPPY_ANDROID_LOCAL_SERVER_URL || 'http://10.0.2.2:3005';
+const DEFAULT_SERVER_URL = Platform.OS === 'android' ? DEFAULT_ANDROID_LOCAL_SERVER_URL : DEFAULT_CLOUD_SERVER_URL;
 
 export function getServerUrl(): string {
     return serverConfigStorage.getString(SERVER_KEY) || 
